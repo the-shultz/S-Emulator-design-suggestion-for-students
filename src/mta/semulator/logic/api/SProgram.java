@@ -1,4 +1,4 @@
-package mta.semulator.logic.model;
+package mta.semulator.logic.api;
 
 import java.util.List;
 
