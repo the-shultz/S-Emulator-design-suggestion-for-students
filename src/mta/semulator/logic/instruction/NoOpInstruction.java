@@ -1,10 +1,12 @@
 package mta.semulator.logic.instruction;
 
+import mta.semulator.logic.api.InstructionData;
+
 public class NoOpInstruction extends AbstractInstruction {
 
 
     public NoOpInstruction() {
-        super("NoOp", 0);
+        super(InstructionData.NO_OP);
     }
 
     @Override

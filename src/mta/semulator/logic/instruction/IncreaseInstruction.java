@@ -1,9 +1,11 @@
 package mta.semulator.logic.instruction;
 
+import mta.semulator.logic.api.InstructionData;
+
 public class IncreaseInstruction extends AbstractInstruction {
 
     public IncreaseInstruction() {
-        super("Increase", 1);
+        super(InstructionData.INCREASE);
     }
 
     @Override
