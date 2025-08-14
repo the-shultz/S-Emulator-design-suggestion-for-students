@@ -1,6 +1,7 @@
 package mta.semulator.logic.api;
 
 import mta.semulator.logic.label.Label;
+import mta.semulator.logic.variable.Variable;
 
 public interface SInstruction {
 
@@ -8,4 +9,5 @@ public interface SInstruction {
     void execute();
     int cycles();
     Label getLabel();
+    Variable getVariable();
 }
