@@ -1,5 +1,7 @@
 package mta.semulator.logic.instruction;
 
+import mta.semulator.logic.execution.ExecutionContext;
+import mta.semulator.logic.label.FixedLabel;
 import mta.semulator.logic.label.Label;
 import mta.semulator.logic.variable.Variable;
 
@@ -14,7 +16,8 @@ public class NoOpInstruction extends AbstractInstruction {
     }
 
     @Override
-    public void execute() {
+    public Label execute(ExecutionContext context) {
+        return FixedLabel.EMPTY;
 
     }
 }
