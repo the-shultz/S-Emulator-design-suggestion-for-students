@@ -1,4 +1,4 @@
-package mta.semulator.logic.api;
+package mta.semulator.logic.instruction;
 
 public enum InstructionData {
 

@@ -1,4 +1,4 @@
-package mta.semulator.logic.api;
+package mta.semulator.logic.instruction;
 
 import mta.semulator.logic.label.Label;
 import mta.semulator.logic.variable.Variable;
